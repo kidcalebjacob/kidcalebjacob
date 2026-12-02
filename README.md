@@ -3,8 +3,7 @@
   <img alt="Caleb Jacob Chrapko: building the tech behind culture" src="./assets/header-light.svg" width="100%">
 </picture>
 
-<br>
-
+<br><br>
 
 I run two things, and they feed each other.
 
