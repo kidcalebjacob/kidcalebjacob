@@ -5,6 +5,7 @@
 
 <br>
 
+
 I run two things, and they feed each other.
 
 **[WALLS Digital](https://digital.walls.agency)** is my product and engineering studio. We build custom software for creators, brands and the companies behind them, shaped around how the business actually works, and we judge it by the numbers it moves.
