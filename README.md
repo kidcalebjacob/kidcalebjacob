@@ -95,6 +95,4 @@ What we build with, across Kenoo and client work.
 
 <p align="center">
   <a href="https://digital.walls.agency">digital.walls.agency</a> &nbsp;·&nbsp; <a href="https://kenoo.io">kenoo.io</a> &nbsp;·&nbsp; <a href="mailto:hello@walls.agency">hello@walls.agency</a>
-  <br><br>
-  <sub>Still loading. That's the point.</sub>
 </p>
