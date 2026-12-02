@@ -10,11 +10,9 @@ I run two things, and they feed each other.
 
 **[Kenoo](https://kenoo.io)** is what I build when no one's paying me. It's one workspace for the work, the money, the calendar and the body. It's in beta, it's genuinely fun to use, and I'm letting people in.
 
-<br>
-
 ### Today
 
-> Planned by the Kenoo scheduler. It picks the order, I just show up.
+Planned by the Kenoo scheduler. It picks the order, I just show up.
 
 | | | |
 |:--|:--|:--|
