@@ -1,33 +1,26 @@
-# Caleb Jacob Chrapko
+<div align="center">
 
-Founder of [WALLS](https://digital.walls.agency) and builder of software systems across analytics, AI, media, e-commerce, and business operations.
+# CALEB JACOB CHRAPKO
 
-My work focuses on designing products and infrastructure that collect, process, enrich, and surface data at scale. I've built platforms spanning AI-powered applications, social analytics, multi-organization SaaS software, custom e-commerce and sweepstakes platforms, nonprofit technology, business intelligence systems, workflow automation, people enrichment tools, and large-scale data collection.
+### FOUNDER · BUILDER · SYSTEMS ARCHITECT
 
-**Areas of focus:**
+<a href="https://digital.walls.agency">
+  <img src="https://img.shields.io/badge/WALLS%20DIGITAL-00E5FF?style=for-the-badge&logo=vercel&logoColor=black" alt="WALLS Digital">
+</a>
 
-* AI applications and content generation systems
-* Multi-organization SaaS platforms
-* Social analytics and audience intelligence
-* Data enrichment and people enrichment platforms
-* Custom e-commerce and sweepstakes systems
-* Nonprofit technology and donation platforms
-* Distributed job processing and workflow automation
-* Backend data collection and scraping infrastructure
-* Internal CRM, operations, and business intelligence systems
+<br>
 
-**Experience includes:**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=700&color=00E5FF&center=true&vCenter=true&width=700&lines=Building+systems+that+turn+data+into+decisions;AI+%C2%B7+SaaS+%C2%B7+Media+%C2%B7+Commerce;Founder+of+WALLS+Entertainment+Group" alt="Animated introduction">
 
-* Designing scalable backend systems and data pipelines
-* Building web and mobile applications with React, React Native, Next.js, and Flutter
-* Developing custom SaaS, nonprofit, and sweepstakes platforms
-* Building distributed worker architectures and queue-based processing systems
-* Operating cloud infrastructure across AWS, Google Cloud, Cloudflare, Hetzner, and Supabase
-* Developing monitoring, enrichment, and intelligence platforms for large datasets
-* Implementing AI-assisted tagging, classification, and automation workflows
-* Optimizing infrastructure costs while maintaining performance and reliability at scale
+<br>
 
-**Technologies:**
-JavaScript • TypeScript • React • React Native • Next.js • Python • Flutter • PostgreSQL • Supabase • AWS • Google Cloud • Cloudflare • Hetzner
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,50:101A3A,100:00E5FF&height=3&section=header" width="100%" alt="">
 
-[caleb@wallsentertainment.com](mailto:caleb@wallsentertainment.com)
+</div>
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│  STATUS: BUILDING                                            │
+│  FOCUS:  DATA · AI · SOFTWARE · ENTERTAINMENT                │
+│  MODE:   TURNING COMPLEXITY INTO SYSTEMS                     │
+└──────────────────────────────────────────────────────────────┘
