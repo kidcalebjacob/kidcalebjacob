@@ -12,7 +12,7 @@ I run two things, and they feed each other.
 
 ### Here's my day to day
 
-Planned by the Kenoo scheduler.
+Planned by Kenoo Calender.
 
 | | | |
 |:--|:--|:--|
