@@ -1,6 +1,6 @@
 # Caleb Jacob Chrapko
 
-Founder of WALLS Entertainment Group and builder of software systems across analytics, AI, media, e-commerce, and business operations.
+Founder of WALLS and builder of software systems across analytics, AI, media, e-commerce, and business operations.
 
 My work focuses on designing products and infrastructure that collect, process, enrich, and surface data at scale. I've built platforms spanning AI-powered applications, social analytics, multi-organization SaaS software, custom e-commerce and sweepstakes platforms, nonprofit technology, business intelligence systems, workflow automation, people enrichment tools, and large-scale data collection.
 
