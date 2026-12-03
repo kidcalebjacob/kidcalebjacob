@@ -12,7 +12,7 @@ I run two things, and they feed each other.
 
 ### Here's my day to day
 
-Planned by Kenoo Calender.
+Planned by Kenoo Calendar.
 
 <table>
 <tr><td><code>09:00</code></td><td>◐ &nbsp;Client build: ship the feature that was due "whenever"</td><td><sub>WALLS Digital</sub></td></tr>
