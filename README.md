@@ -3,8 +3,7 @@
   <img alt="Caleb Jacob Chrapko: building the tech behind culture" src="./assets/header-light.svg" width="100%">
 </picture>
 
-<br><br>
-
+<br>
 **[WALLS Digital](https://digital.walls.agency)** is my product and engineering studio. We build custom software for brands and creators, tailored for culture behind them.
 
 **[Kenoo](https://kenoo.io)** is what I build when no one's paying me. It's one workspace for the work, the money, the calendar and the body. It's in beta, it's genuinely fun to use, and I'm letting people in.
