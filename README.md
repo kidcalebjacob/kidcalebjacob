@@ -9,7 +9,7 @@
 
 **[Kenoo](https://kenoo.io)** is what I build when no one's paying me. It's in beta and I'm letting people in.
 
-### Here's my day to day
+### Here's a typical day in my life...
 
 Planned by Kenoo Calendar.
 
