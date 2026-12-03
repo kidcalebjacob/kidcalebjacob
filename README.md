@@ -9,9 +9,7 @@
 
 **[Kenoo](https://kenoo.io)** is what I build when no one's paying me. It's in beta and I'm letting people in.
 
-### Here's a typical day in my life...
-
-Planned by Kenoo Calendar.
+### Here's a typical day in my life planned by Kenoo Calendar.
 
 <table>
 <tr><td><code>09:00</code></td><td>◐ &nbsp;Client build: ship the feature that was due "whenever"</td><td><sub>WALLS Digital</sub></td></tr>
