@@ -83,13 +83,13 @@ Nine apps on one login, and an MCP server so Claude or ChatGPT can run any of th
 What we build with, across Kenoo and client work.
 
 <table>
-<tr><td><b>AI</b></td><td>Model Context Protocol · Claude API · OpenAI · Whisper · Gemini · DeepSeek · ElevenLabs · Vercel AI SDK</td></tr>
-<tr><td><b>Apps</b></td><td>TypeScript · Next.js · React · React Native · Swift · Kotlin · Tailwind CSS · Framer Motion · GSAP · D3</td></tr>
-<tr><td><b>Data</b></td><td>Supabase · PostgreSQL · Python · Node.js · Firebase · pg_cron</td></tr>
-<tr><td><b>Cloud</b></td><td>AWS (ECS Fargate, Lambda, SQS, SNS, EventBridge, SES, S3) · Google Cloud Run · Pub/Sub · Cloudflare R2 · Vercel · Docker · Terraform · GitHub Actions · Hetzner</td></tr>
-<tr><td><b>Payments</b></td><td>Stripe · Plaid · PayPal</td></tr>
-<tr><td><b>Growth</b></td><td>Meta Marketing API · Meta CAPI · Google Ads API · Klaviyo · PostHog · Twilio · Apollo</td></tr>
-<tr><td><b>Media</b></td><td>FFmpeg · YouTube Data API · Spotify · Strava · Ticketmaster · Setlist.fm · MusicBrainz · Gmail and Google Calendar APIs · Apple HealthKit</td></tr>
+<tr><td><b>AI</b></td><td>Model Context Protocol · Claude API · OpenAI · Whisper · Gemini · DeepSeek · ElevenLabs · Vercel AI SDK · Firecrawl · Tesseract OCR</td></tr>
+<tr><td><b>Apps</b></td><td>TypeScript · Next.js · React · React Native · Expo · Swift · Kotlin · Tauri · Rust · Vite · Tailwind CSS · shadcn/ui · Tiptap · Framer Motion · GSAP · Three.js · Rive · D3 · MapLibre</td></tr>
+<tr><td><b>Data</b></td><td>Supabase · PostgreSQL · Firebase · Firestore · Python · Node.js · Express · Flask · Socket.IO · TanStack Query · Zod · Pydantic · pg_cron · Sanity</td></tr>
+<tr><td><b>Cloud</b></td><td>AWS (ECS Fargate, Lambda, SQS, SNS, EventBridge, SES, S3, KMS, ECR, Secrets Manager, CloudWatch) · Google Cloud (Run, Functions, Pub/Sub, Storage) · Cloudflare R2 · Vercel · Docker · Terraform · GitHub Actions · Hetzner · PM2</td></tr>
+<tr><td><b>Payments</b></td><td>Stripe · Plaid · PayPal · Shopify</td></tr>
+<tr><td><b>Growth</b></td><td>Meta Marketing API · Meta CAPI · Google Ads API · Klaviyo · PostHog · Resend · Twilio · Apollo</td></tr>
+<tr><td><b>Media</b></td><td>FFmpeg · Sharp · MoviePy · librosa · Playwright · PDF.js · pdf-lib · YouTube Data API · Spotify · Deezer · Strava · Ticketmaster · Setlist.fm · MusicBrainz · Gmail and Google Calendar APIs · Apple HealthKit</td></tr>
 </table>
 
 <br>
