@@ -14,15 +14,15 @@ I run two things, and they feed each other.
 
 Planned by Kenoo Calender.
 
-| | | |
-|:--|:--|:--|
-| `09:00` | ◐ &nbsp;Client build: ship the feature that was due "whenever" | <sub>WALLS Digital</sub> |
-| `11:00` | ◐ &nbsp;Kickoff call with a new client. Figure out how their business really runs | <sub>WALLS Digital</sub> |
-| `12:30` | ● &nbsp;Lunch, logged by a photo | <sub>Kenoo Health</sub> |
-| `13:30` | ◌ &nbsp;Read every beta tester's feedback. Fix the one everyone mentioned | <sub>Kenoo</sub> |
-| `15:00` | ◌ &nbsp;Find out which brands are paying creators this week | <sub>WALLS</sub> |
-| `17:00` | ◌ &nbsp;Strength, upper body. The database tracks the PRs, not me | <sub>Kenoo Health</sub> |
-| `21:00` | ◌ &nbsp;Build something nobody asked for | <sub>?</sub> |
+<table>
+<tr><td><code>09:00</code></td><td>◐ &nbsp;Client build: ship the feature that was due "whenever"</td><td><sub>WALLS Digital</sub></td></tr>
+<tr><td><code>11:00</code></td><td>◐ &nbsp;Kickoff call with a new client. Figure out how their business really runs</td><td><sub>WALLS Digital</sub></td></tr>
+<tr><td><code>12:30</code></td><td>● &nbsp;Lunch, logged by a photo</td><td><sub>Kenoo Health</sub></td></tr>
+<tr><td><code>13:30</code></td><td>◌ &nbsp;Read every beta tester's feedback. Fix the one everyone mentioned</td><td><sub>Kenoo</sub></td></tr>
+<tr><td><code>15:00</code></td><td>◌ &nbsp;Find out which brands are paying creators this week</td><td><sub>WALLS</sub></td></tr>
+<tr><td><code>17:00</code></td><td>◌ &nbsp;Strength, upper body. The database tracks the PRs, not me</td><td><sub>Kenoo Health</sub></td></tr>
+<tr><td><code>21:00</code></td><td>◌ &nbsp;Build something nobody asked for</td><td><sub>?</sub></td></tr>
+</table>
 
 <br>
 
@@ -30,14 +30,14 @@ Planned by Kenoo Calender.
 
 We take on a small number of custom builds at a time. Some of the work:
 
-| | | |
-|:--|:--|:--|
-| **MurphsLife Foundation** | Rebuilt their fundraising engine: AI support desk, donor intelligence, Stripe and PayPal on one record | **6×** monthly donations |
-| **PostShow** | A social network for live music on an ingest pipeline for 29 countries | **100K+** events a day |
-| **Vista Golf** | Live giveaways that draw a winner from millions of entries, provably fair | **Milliseconds** per draw |
-| **WALLS Entertainment** | A creator intelligence engine: what content wins and which brands are paying for it | **50K+** posts analyzed |
-| **Take Up Space Studios** | Everything a creator needs to host her own trips: deposits, payment plans, QR check-in | **End to end** |
-| **Dr. Pickle PHD** | Turned a viral character into a subscription product in four languages | **1** avatar, paid |
+<table>
+<tr><td><b>MurphsLife Foundation</b></td><td>Rebuilt their fundraising engine: AI support desk, donor intelligence, Stripe and PayPal on one record</td><td><b>6×</b> monthly donations</td></tr>
+<tr><td><b>PostShow</b></td><td>A social network for live music on an ingest pipeline for 29 countries</td><td><b>100K+</b> events a day</td></tr>
+<tr><td><b>Vista Golf</b></td><td>Live giveaways that draw a winner from millions of entries, provably fair</td><td><b>Milliseconds</b> per draw</td></tr>
+<tr><td><b>WALLS Entertainment</b></td><td>A creator intelligence engine: what content wins and which brands are paying for it</td><td><b>50K+</b> posts analyzed</td></tr>
+<tr><td><b>Take Up Space Studios</b></td><td>Everything a creator needs to host her own trips: deposits, payment plans, QR check-in</td><td><b>End to end</b></td></tr>
+<tr><td><b>Dr. Pickle PHD</b></td><td>Turned a viral character into a subscription product in four languages</td><td><b>1</b> avatar, paid</td></tr>
+</table>
 
 <p>
   <a href="https://digital.walls.agency/work"><b>See the work →</b></a> &nbsp;&nbsp;
@@ -78,15 +78,15 @@ Nine apps on one login, and an MCP server so Claude or ChatGPT can run any of th
 
 What we build with, across Kenoo and client work.
 
-| | |
-|:--|:--|
-| **AI** | Model Context Protocol · Claude API · OpenAI · Whisper · Gemini · DeepSeek · ElevenLabs · Vercel AI SDK |
-| **Apps** | TypeScript · Next.js · React · React Native · Swift · Kotlin · Tailwind CSS · Framer Motion · GSAP · D3 |
-| **Data** | Supabase · PostgreSQL · Python · Node.js · Firebase · pg_cron |
-| **Cloud** | AWS (ECS Fargate, Lambda, SQS, SNS, EventBridge, SES, S3) · Google Cloud Run · Pub/Sub · Cloudflare R2 · Vercel · Docker · Terraform · GitHub Actions · Hetzner |
-| **Payments** | Stripe · Plaid · PayPal |
-| **Growth** | Meta Marketing API · Meta CAPI · Google Ads API · Klaviyo · PostHog · Twilio · Apollo |
-| **Media** | FFmpeg · YouTube Data API · Spotify · Strava · Ticketmaster · Setlist.fm · MusicBrainz · Gmail and Google Calendar APIs · Apple HealthKit |
+<table>
+<tr><td><b>AI</b></td><td>Model Context Protocol · Claude API · OpenAI · Whisper · Gemini · DeepSeek · ElevenLabs · Vercel AI SDK</td></tr>
+<tr><td><b>Apps</b></td><td>TypeScript · Next.js · React · React Native · Swift · Kotlin · Tailwind CSS · Framer Motion · GSAP · D3</td></tr>
+<tr><td><b>Data</b></td><td>Supabase · PostgreSQL · Python · Node.js · Firebase · pg_cron</td></tr>
+<tr><td><b>Cloud</b></td><td>AWS (ECS Fargate, Lambda, SQS, SNS, EventBridge, SES, S3) · Google Cloud Run · Pub/Sub · Cloudflare R2 · Vercel · Docker · Terraform · GitHub Actions · Hetzner</td></tr>
+<tr><td><b>Payments</b></td><td>Stripe · Plaid · PayPal</td></tr>
+<tr><td><b>Growth</b></td><td>Meta Marketing API · Meta CAPI · Google Ads API · Klaviyo · PostHog · Twilio · Apollo</td></tr>
+<tr><td><b>Media</b></td><td>FFmpeg · YouTube Data API · Spotify · Strava · Ticketmaster · Setlist.fm · MusicBrainz · Gmail and Google Calendar APIs · Apple HealthKit</td></tr>
+</table>
 
 <br>
 
