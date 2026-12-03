@@ -6,7 +6,7 @@
 <br><br>
 I run two things, and they feed each other.
 
-**[WALLS Digital](https://digital.walls.agency)** is my product and engineering studio. We build custom software for creators, brands and the companies behind them, shaped around how the business actually works, and we judge it by the numbers it moves.
+**[WALLS Digital](https://digital.walls.agency)** is my product and engineering studio. We build custom software for brands and creators, tailored for culture behind them.
 
 **[Kenoo](https://kenoo.io)** is what I build when no one's paying me. It's one workspace for the work, the money, the calendar and the body. It's in beta, it's genuinely fun to use, and I'm letting people in.
 
