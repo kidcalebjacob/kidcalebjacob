@@ -11,15 +11,24 @@
 
 ### Here's a typical day in my life... planned by Kenoo Calendar
 
+Every block gets a reason. Priority is never a hard rule; it's one weight in a score that also counts deadlines, hours left, switching cost and how long I can go without checking messages. The scheduler tries lots of different orders and keeps the one that scores best.
+
 <table>
-<tr><td><code>09:00</code></td><td>◐ &nbsp;Client build: ship the feature that was due "whenever"</td><td><sub>WALLS Digital</sub></td></tr>
-<tr><td><code>11:00</code></td><td>◐ &nbsp;Kickoff call with a new client. Figure out how their business really runs</td><td><sub>WALLS Digital</sub></td></tr>
-<tr><td><code>12:30</code></td><td>● &nbsp;Lunch, logged by a photo</td><td><sub>Kenoo Health</sub></td></tr>
-<tr><td><code>13:30</code></td><td>◌ &nbsp;Read every beta tester's feedback. Fix the one everyone mentioned</td><td><sub>Kenoo</sub></td></tr>
-<tr><td><code>15:00</code></td><td>◌ &nbsp;Find out which brands are paying creators this week</td><td><sub>WALLS</sub></td></tr>
-<tr><td><code>17:00</code></td><td>◌ &nbsp;Strength, upper body. The database tracks the PRs, not me</td><td><sub>Kenoo Health</sub></td></tr>
-<tr><td><code>21:00</code></td><td>◌ &nbsp;Build something nobody asked for</td><td><sub>?</sub></td></tr>
+<tr><td valign="top"><code>08:30</code></td><td>● &nbsp;<b>Check messages</b><br><sub>Slack, email and texts in one go. I can be away for 2 hours max, so the next check is 10:45 and nothing breaks my focus before then.</sub></td><td valign="top"><sub>Check-in</sub></td></tr>
+<tr><td valign="top"><code>08:45</code></td><td>● &nbsp;<b>Client build: ship the feature that was due "whenever"</b><br><sub>Highest score of the day: hard deadline Friday × high priority × 2 hours left. Kept in one unbroken block, because splitting it costs ~30 min of getting back into it.</sub></td><td valign="top"><sub>WALLS Digital</sub></td></tr>
+<tr><td valign="top"><code>10:45</code></td><td>● &nbsp;<b>Check messages</b><br><sub>Dropped into the 15 min I hold before every meeting, so it costs zero focus time.</sub></td><td valign="top"><sub>Check-in</sub></td></tr>
+<tr><td valign="top"><code>11:00</code></td><td>● &nbsp;<b>Kickoff call with a new client</b><br><sub>Meetings are fixed. Everything else plans around them.</sub></td><td valign="top"><sub>Google Calendar</sub></td></tr>
+<tr><td valign="top"><code>12:00</code></td><td>● &nbsp;<b>Lunch, logged by a photo</b><br><sub>Calories and macros from one picture.</sub></td><td valign="top"><sub>Kenoo Health</sub></td></tr>
+<tr><td valign="top"><code>12:45</code></td><td>● &nbsp;<b>Check messages</b><br><sub>The 2-hour clock keeps running, even through meetings.</sub></td><td valign="top"><sub>Check-in</sub></td></tr>
+<tr><td valign="top"><code>13:00</code></td><td>◐ &nbsp;<b>Fix the bug every beta tester mentioned</b><br><sub>Moving from client work to Kenoo costs 15 min to switch gears, so the scheduler switches once, at lunch, not mid-morning.</sub></td><td valign="top"><sub>Kenoo</sub></td></tr>
+<tr><td valign="top"><code>14:30</code></td><td>◌ &nbsp;<b>Ship the follow-up fix</b><br><sub>Same project, so the switch is basically free. Stacked back to back on purpose.</sub></td><td valign="top"><sub>Kenoo</sub></td></tr>
+<tr><td valign="top"><code>15:00</code></td><td>◌ &nbsp;<b>Check messages</b><br><sub>Doubles as the switch to WALLS, so I lose no time to it.</sub></td><td valign="top"><sub>Check-in</sub></td></tr>
+<tr><td valign="top"><code>15:15</code></td><td>◌ &nbsp;<b>Find which brands are paying creators this week</b><br><sub>Its soft deadline was yesterday. Soft deadlines get more urgent every day they slip, so it jumped ahead of three no-rush tasks.</sub></td><td valign="top"><sub>WALLS</sub></td></tr>
+<tr><td valign="top"><code>17:00</code></td><td>◌ &nbsp;<b>Strength, upper body</b><br><sub>Goal: 3 sessions a week. Booked itself into the first free evening. The database tracks the PRs, not me.</sub></td><td valign="top"><sub>Kenoo Health</sub></td></tr>
+<tr><td valign="top"><code>21:00</code></td><td>◌ &nbsp;<b>Build something nobody asked for</b><br><sub>Not on the calendar. Some things you just do.</sub></td><td valign="top"><sub>?</sub></td></tr>
 </table>
+
+<sub><b>Plan score:</b> 5h 30m of focus · 0 deadlines missed · 0 tasks split · 2 project switches, both at natural breaks · 4 message checks</sub>
 
 <br>
 
