@@ -11,7 +11,7 @@
 
 ### Here's a typical day in my life... planned by Kenoo Calendar
 
-Every block gets a reason. Priority is never a hard rule; it's one weight in a score that also counts deadlines, hours left, switching cost and how long I can go without checking messages. The scheduler tries lots of different orders and keeps the one that scores best.
+Every block comes with a reason.
 
 <table>
 <tr><td valign="top"><code>08:30</code></td><td>● &nbsp;<b>Check messages</b><br><sub>Slack, email and texts in one go. I can be away for 2 hours max, so the next check is 10:45 and nothing breaks my focus before then.</sub></td><td valign="top"><sub>Check-in</sub></td></tr>
