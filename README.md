@@ -11,8 +11,6 @@
 
 ### Here's a typical day in my life... planned by Kenoo Calendar
 
-Every block comes with a reason.
-
 <table>
 <tr><td valign="top"><code>08:30</code></td><td>● &nbsp;<b>Check messages</b><br><sub><i>Reasoning:</i> Slack, email and texts in one go. You can be away for 2 hours max, so the next check is at 10:45 and nothing interrupts your focus until then.</sub></td><td valign="top"><sub>Check-in</sub></td></tr>
 <tr><td valign="top"><code>08:45</code></td><td>● &nbsp;<b>Client build: ship the feature that was due "whenever"</b><br><sub><i>Reasoning:</i> Highest score of the day: hard deadline Friday × high priority × 2 hours left. Kept in one unbroken block, because splitting it would cost you ~30 min of getting back into it.</sub></td><td valign="top"><sub>WALLS Digital</sub></td></tr>
